@@ -11,9 +11,12 @@ const { ensureAdmin } = require("./controllers/authController");
 const app = express();
 
 const PORT = Number(process.env.PORT) || 3000;
-const allowedOrigins = (process.env.FRONTEND_ORIGIN || "http://localhost:5173")
-    .split(",")
-    .map((origin) => origin.trim());
+const allowedOrigins = [
+    ...(process.env.FRONTEND_ORIGIN || "http://localhost:5173")
+        .split(",")
+        .map((origin) => origin.trim()),
+    "https://pralax-music-streaming-web-app.vercel.app",
+];
 app.set("trust proxy", 1);
 app.set("query parser", "simple");
 
