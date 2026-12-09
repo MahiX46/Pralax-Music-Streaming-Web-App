@@ -1,30 +1,54 @@
+require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
+const cookieParser = require("cookie-parser");
+const helmet = require("helmet");
 const path = require("path");
 const fs = require("fs");
+const connectDatabase = require("./config/database");
+const { ensureAdmin } = require("./controllers/authController");
 
 const app = express();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
+const allowedOrigins = (process.env.FRONTEND_ORIGIN || "http://localhost:5173")
+    .split(",")
+    .map((origin) => origin.trim());
+app.set("trust proxy", 1);
+app.set("query parser", "simple");
 
 
 // =====================================
 // MIDDLEWARE
 // =====================================
 
-app.use(cors());
+app.use(cors({
+    origin(origin, callback) {
+        const localDevOrigin = process.env.NODE_ENV !== "production" &&
+            /^https?:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin || "");
+        if (!origin || allowedOrigins.includes(origin) || localDevOrigin) return callback(null, true);
+        return callback(new Error("Origin is not allowed by CORS"));
+    },
+    credentials: true,
+}));
 
-app.use(express.json());
+app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }));
+app.use(express.json({ limit: "32kb", inflate: false }));
+app.use(cookieParser());
+
+app.use("/api/auth", require("./routes/authRoutes"));
+app.use("/api/library", require("./routes/libraryRoutes"));
+app.use("/api/admin", require("./routes/adminRoutes"));
+
+const publicApiBase = (req) =>
+    (process.env.PUBLIC_API_URL || `${req.protocol}://${req.get("host")}`).replace(/\/$/, "");
 
 
 // =====================================
 // MUSIC FOLDER LOCATION
 // =====================================
 
-const musicFolder = path.join(
-    __dirname,
-    "../music"
-);
+const musicFolder = process.env.MUSIC_DIR || path.join(__dirname, "../music");
 
 
 // =====================================
@@ -176,11 +200,11 @@ app.get(
 
 
                         audio:
-                            `http://localhost:${PORT}/music/${encodeURIComponent(file)}`,
+                            `${publicApiBase(req)}/music/${encodeURIComponent(file)}`,
 
 
                         cover:
-                            `http://localhost:${PORT}/api/cover/${encodeURIComponent(file)}`
+                            `${publicApiBase(req)}/api/cover/${encodeURIComponent(file)}`
 
                     };
 
@@ -224,11 +248,11 @@ app.get(
 
 
                         audio:
-                            `http://localhost:${PORT}/music/${encodeURIComponent(file)}`,
+                            `${publicApiBase(req)}/music/${encodeURIComponent(file)}`,
 
 
                         cover:
-                            `http://localhost:${PORT}/api/cover/${encodeURIComponent(file)}`
+                            `${publicApiBase(req)}/api/cover/${encodeURIComponent(file)}`
 
                     });
 
@@ -392,29 +416,22 @@ app.get(
 // START SERVER
 // =====================================
 
-app.listen(
-    PORT,
-    () => {
-
-        console.log(
-            "================================="
-        );
-
-        console.log(
-            "🎵 PRALAX BACKEND STARTED"
-        );
-
-        console.log(
-            `http://localhost:${PORT}`
-        );
-
-        console.log(
-            `http://localhost:${PORT}/api/songs`
-        );
-
-        console.log(
-            "================================="
-        );
-
+async function startServer() {
+    try {
+        const connected = await connectDatabase();
+        if (connected) await ensureAdmin();
+    } catch (error) {
+        console.error("MongoDB setup failed:", error.message);
+        console.error("Music APIs will start; account APIs will return a connection error.");
     }
-);
+
+    app.listen(PORT, () => {
+        console.log("=================================");
+        console.log("🎵 PRALAX BACKEND STARTED");
+        console.log(`http://localhost:${PORT}`);
+        console.log(`http://localhost:${PORT}/api/songs`);
+        console.log("=================================");
+    });
+}
+
+startServer();

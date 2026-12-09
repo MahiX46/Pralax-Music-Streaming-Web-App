@@ -1,0 +1,64 @@
+
+/* =================================
+   PRALAX RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 70px;
+    }
+
+    .main-content {
+        margin-left: 70px;
+        padding: 15px;
+    }
+
+    .music-player {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .now-playing img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .volume-container {
+        display: none;
+    }
+
+    .pralax-banner h1 {
+        font-size: 24px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    .music-player {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-container {
+        gap: 5px;
+    }
+}
