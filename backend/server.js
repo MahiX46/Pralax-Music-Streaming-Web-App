@@ -87,6 +87,19 @@ app.get(
 
         try {
 
+            // Prefer the checked-in catalog when songs are hosted externally.
+            // This lets the API serve the same metadata in deployments where
+            // the local music folder is not included.
+            const catalogPath = path.join(__dirname, "data", "songs.json");
+
+            if (fs.existsSync(catalogPath)) {
+                const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+
+                if (Array.isArray(catalog)) {
+                    return res.json(catalog);
+                }
+            }
+
             const musicMetadata =
                 await import(
                     "music-metadata"

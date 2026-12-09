@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "title": "Baagundu Po",
+    "artist": "Sai Abhyankkar, Sanjith Hegde",
+    "album": "Dude",
+    "filename": "00 - Baagundu Po - Naa-Songs.com.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/00%20-%20Baagundu%20Po%20-%20Naa-Songs.com.mp3",
+    "cover": ""
+  },
+  {
+    "id": 2,
+    "title": "Boom Boom",
+    "artist": "Deepthi Suresh, Sai Abhyankkar",
+    "album": "Dude",
+    "filename": "00 - Boom Boom - Naa-Songs.com.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/00%20-%20Boom%20Boom%20-%20Naa-Songs.com.mp3",
+    "cover": ""
+  },
+  {
+    "id": 3,
+    "title": "Nee Gunde Lona",
+    "artist": "Ramajogayya Sastry, Sai Abhyankkar",
+    "album": "Dude",
+    "filename": "00 - Nee Gunde Lona - Naa-Songs.com.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/00%20-%20Nee%20Gunde%20Lona%20-%20Naa-Songs.com.mp3",
+    "cover": ""
+  },
+  {
+    "id": 4,
+    "title": "Singari",
+    "artist": "Sai Abhyankkar",
+    "album": "Dude",
+    "filename": "00 - Singari - Naa-Songs.com.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/00%20-%20Singari%20-%20Naa-Songs.com.mp3",
+    "cover": ""
+  },
+  {
+    "id": 5,
+    "title": "Aaya Sher :: SenSongsMp3.Com",
+    "artist": "Addula Jangireddy, Akunoori Devaihah, Anirudh Ravichander",
+    "album": "The Paradise (2026)",
+    "filename": "Aaya Sher.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Aaya%20Sher.mp3",
+    "cover": ""
+  },
+  {
+    "id": 6,
+    "title": "Ain't Nobody :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Heisenberg, Ram Kumar",
+    "album": "DC (2026)",
+    "filename": "Aint Nobody.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Aint%20Nobody.mp3",
+    "cover": ""
+  },
+  {
+    "id": 7,
+    "title": "Ala Bolelo :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "Jailer 2 (2026)",
+    "filename": "Ala Bolelo.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Ala%20Bolelo.mp3",
+    "cover": ""
+  },
+  {
+    "id": 8,
+    "title": "Anjaana Anjaani :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Sublashini",
+    "album": "The Paradise (2026)",
+    "filename": "Anjaana Anjaani.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Anjaana%20Anjaani.mp3",
+    "cover": ""
+  },
+  {
+    "id": 9,
+    "title": "Bangaram :: SenSongsMp3.Com",
+    "artist": "Akhil Akkineni",
+    "album": "Lenin (2026)",
+    "filename": "Bangaram.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Bangaram.mp3",
+    "cover": ""
+  },
+  {
+    "id": 10,
+    "title": "Bloody Valentine (Instrumental) :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "Bloody Valentine (Instrumental).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Bloody%20Valentine%20(Instrumental).mp3",
+    "cover": ""
+  },
+  {
+    "id": 11,
+    "title": "Bum Baa Diga Diga :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Vedan, Heisenberg",
+    "album": "DC (2026)",
+    "filename": "Bum Baa Diga Diga.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Bum%20Baa%20Diga%20Diga.mp3",
+    "cover": ""
+  },
+  {
+    "id": 12,
+    "title": "Das and Parvathy (Instrumental) :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "Das and Parvathy (Instrumental).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Das%20and%20Parvathy%20(Instrumental).mp3",
+    "cover": ""
+  },
+  {
+    "id": 13,
+    "title": "Dhumavati :: SenSongsMp3.Com",
+    "artist": "Mangli",
+    "album": "The Paradise (2026)",
+    "filename": "Dhumavati.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Dhumavati.mp3",
+    "cover": ""
+  },
+  {
+    "id": 14,
+    "title": "Don't Give A Damn :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Heisenberg",
+    "album": "DC (2026)",
+    "filename": "Dont Give A Damn.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Dont%20Give%20A%20Damn.mp3",
+    "cover": ""
+  },
+  {
+    "id": 15,
+    "title": "Echoes of DC (Instrumental) :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "Echoes of DC (Instrumental).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Echoes%20of%20DC%20(Instrumental).mp3",
+    "cover": ""
+  },
+  {
+    "id": 16,
+    "title": "Endhayya Saami :: SenSongsMp3.Com",
+    "artist": "Ajay Gogavale,Shweta Mohan",
+    "album": "Ranabaali (2026)",
+    "filename": "Endhayya Saami.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Endhayya%20Saami.mp3",
+    "cover": ""
+  },
+  {
+    "id": 17,
+    "title": "Hangova :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Heisenberg",
+    "album": "DC (2026)",
+    "filename": "Hangova.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Hangova.mp3",
+    "cover": ""
+  },
+  {
+    "id": 18,
+    "title": "Irumudi Kattu :: SenSongsMp3.Com",
+    "artist": "GV Prakash Kumar",
+    "album": "Irumudi (2026)",
+    "filename": "Irumudi Kattu.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Irumudi%20Kattu.mp3",
+    "cover": ""
+  },
+  {
+    "id": 19,
+    "title": "Jaya Mangalam :: SenSongsMp3.COM",
+    "artist": "SP Charan, Kumara Vagdevi, Vijaya Lakshmi",
+    "album": "Lenin (2026)",
+    "filename": "Jaya Mangalam.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Jaya%20Mangalam.mp3",
+    "cover": ""
+  },
+  {
+    "id": 20,
+    "title": "Kalyani (pagalall.com)",
+    "artist": "Arjn, Shreya Ghoshal",
+    "album": "Kalyani - ARJN, Shreya Ghoshal (pagalall.com)",
+    "filename": "Kalyani ARJN, Shreya Ghoshal (pagalall.com).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).mp3",
+    "cover": ""
+  },
+  {
+    "id": 21,
+    "title": "Kamsahamnida :: SenSongsMp3.Com",
+    "artist": "Sid Sriram",
+    "album": "Korean Kanakaraju (2026)",
+    "filename": "Kamsahamnida.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Kamsahamnida.mp3",
+    "cover": ""
+  },
+  {
+    "id": 22,
+    "title": "Karthika Maasam :: SenSongsMp3.Com",
+    "artist": "GV Prakash Kumar",
+    "album": "Irumudi (2026)",
+    "filename": "Karthika Maasam.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Karthika%20Maasam.mp3",
+    "cover": ""
+  },
+  {
+    "id": 23,
+    "title": "Malayla :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "Malayla.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Malayla.mp3",
+    "cover": ""
+  },
+  {
+    "id": 24,
+    "title": "Mallepoola Pallaki :: SenSongsMp3.Com",
+    "artist": "Dappu Srinu",
+    "album": "Irumudi (2026)",
+    "filename": "Mallepoola Pallaki.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Mallepoola%20Pallaki.mp3",
+    "cover": ""
+  },
+  {
+    "id": 25,
+    "title": "Namaste :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "Namaste.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Namaste.mp3",
+    "cover": ""
+  },
+  {
+    "id": 26,
+    "title": "Poratame 3.O :: SenSongsMp3.Com",
+    "artist": "Karthik, Sanvi Sudeep",
+    "album": "Hit 3 (2025)",
+    "filename": "Poratame 3.O.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Poratame%203.O.mp3",
+    "cover": ""
+  },
+  {
+    "id": 27,
+    "title": "Prema Velluva :: SenSongsMp3.Com",
+    "artist": "Sid Sriram, Nutana Mohan",
+    "album": "Hit 3 (2025)",
+    "filename": "Prema Velluva.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Prema%20Velluva.mp3",
+    "cover": ""
+  },
+  {
+    "id": 28,
+    "title": "Raavanaa Sandanaala :: SenSongsMp3.COM",
+    "artist": "Kareemullah",
+    "album": "Lenin (2026)",
+    "filename": "Raavanaa Sandanaala.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Raavanaa%20Sandanaala.mp3",
+    "cover": ""
+  },
+  {
+    "id": 29,
+    "title": "Raga of Madness :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Vishal Mishra",
+    "album": "DC (2026)",
+    "filename": "Raga of Madness.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Raga%20of%20Madness.mp3",
+    "cover": ""
+  },
+  {
+    "id": 30,
+    "title": "Raga of Revenge :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "Raga of Revenge.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Raga%20of%20Revenge.mp3",
+    "cover": ""
+  },
+  {
+    "id": 31,
+    "title": "Sammakka :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "The Paradise (2026)",
+    "filename": "Sammakka.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Sammakka.mp3",
+    "cover": ""
+  },
+  {
+    "id": 32,
+    "title": "Soul of Lenin :: SenSongsMp3.Com",
+    "artist": "Thaman S, Kumara Vagdevi",
+    "album": "Lenin (2026)",
+    "filename": "Soul of Lenin.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Soul%20of%20Lenin.mp3",
+    "cover": ""
+  },
+  {
+    "id": 33,
+    "title": "Tere Ishk Mein",
+    "artist": "A.R. Rahman, Arijit Singh, Irshad Kamil",
+    "album": "Tere Ishk Mein",
+    "filename": "Tere Ishk Mein (PenduJatt.Com.Se).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Tere%20Ishk%20Mein%20(PenduJatt.Com.Se).mp3",
+    "cover": ""
+  },
+  {
+    "id": 34,
+    "title": "Thaalam Trip (Instrumental) :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Shivapriya",
+    "album": "DC (2026)",
+    "filename": "Thaalam Trip (Instrumental).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Thaalam%20Trip%20(Instrumental).mp3",
+    "cover": ""
+  },
+  {
+    "id": 35,
+    "title": "Thanu :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "Hit 3 (2025)",
+    "filename": "Thanu.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Thanu.mp3",
+    "cover": ""
+  },
+  {
+    "id": 36,
+    "title": "The Rose (Instrumental) :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander",
+    "album": "DC (2026)",
+    "filename": "The Rose (Instrumental).mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/The%20Rose%20(Instrumental).mp3",
+    "cover": ""
+  },
+  {
+    "id": 37,
+    "title": "Vaa Re Vaa Vaa Re Vaa :: SenSongsMp3.Com",
+    "artist": "Jubin Nautiyal, Swetha Mohan",
+    "album": "Lenin (2026)",
+    "filename": "Vaa Re Vaa Vaa Re Vaa.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Vaa%20Re%20Vaa%20Vaa%20Re%20Vaa.mp3",
+    "cover": ""
+  },
+  {
+    "id": 38,
+    "title": "Vizhigale :: SenSongsMp3.Com",
+    "artist": "Anirudh Ravichander, Heisenberg",
+    "album": "DC (2026)",
+    "filename": "Vizhigale.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Vizhigale.mp3",
+    "cover": ""
+  },
+  {
+    "id": 39,
+    "title": "Yesha Nagula :: SenSongsMp3.Com",
+    "artist": "Addula Jangireddy, Prabha",
+    "album": "The Paradise (2026)",
+    "filename": "Yesha Nagula.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Yesha%20Nagula.mp3",
+    "cover": ""
+  },
+  {
+    "id": 40,
+    "title": "Yetta Yetta :: SenSongsMp3.Com ",
+    "artist": "Thaman S, Sri Krishna",
+    "album": "Lenin (2026)",
+    "filename": "Yetta Yetta.mp3",
+    "audio": "https://lirf93kqkfa8658h.public.blob.vercel-storage.com/songs/Yetta%20Yetta.mp3",
+    "cover": ""
+  }
+]
